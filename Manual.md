@@ -119,9 +119,9 @@ Completion inserts either Markdown or Unicode, depending on configuration.
 Keeps track of 5 most recently used local branches for a repository and providers `Switch Recent Git Branches` action to show popup
 that allows fast switching. Popup entries ordering is from least recently used.
 
-### Branch cleanup
-*Added in 203.5.10*
+![recent-branches-switcher.png](manual_assets/recent-branches-switcher.png)
 
+### Branch cleanup
 Detects merged and non-merged but stale branches. Cleanup can be executed manually from `Git / GitToolBox / Git Branches Cleanup`
 or automatically. Branches can be excluded using glob patterns.
 
