@@ -6,7 +6,7 @@
     2. [Global](#global-configuration)
        1. [Notifications](#notifications)
     3. [Project](#project-configuration)
-        1. [Defaults for new project](#defaults-for-new-project)
+        1. [Defaults for a new project](#defaults-for-a-new-project)
         2. [Project general configuration](#project-general-configuration)
             1. [Parent branch mode](#parent-branch-mode)
         3. [Automatic fetch exclusions](#automatic-fetch-exclusions)
@@ -20,11 +20,12 @@
 5. [Behind tracker](#behind-tracker)
 6. [Commit dialog branch completion](#commit-dialog-branch-completion)
 7. [Commit dialog gitmoji completion](#commit-dialog-gitmoji-completion)
-8. [Recent branches switcher](#recent-branches-switcher)
-9. [Branch cleanup](#branch-cleanup)
-10. [Push selected tags](#push-selected-tags)
-11. [Issue Navigation integration](#issue-navigation-integration)
-12. [Git Extender integration](#git-extender-integration)
+8. [Commit message validation](#commit-message-validation)
+9. [Recent branches switcher](#recent-branches-switcher)
+10. [Branch cleanup](#branch-cleanup)
+11. [Push selected tags](#push-selected-tags)
+12. [Issue Navigation integration](#issue-navigation-integration)
+13. [Git Extender integration](#git-extender-integration)
 
 ### Git status display
 Git status shows the following information:
@@ -115,6 +116,14 @@ Completion inserts either Markdown or Unicode, depending on configuration.
 
 ![completion-gitmoji.png](manual_assets/completion-gitmoji.png)
 
+### Commit message validation
+Before commit checks can verify whether a commit message:
+* contains reference to issue referenced by branch name
+* matches a regular expression
+
+![commit-message-validation-dialog.png](manual_assets/commit-message-validation-dialog.png)
+![commit-message-validation-config.png](manual_assets/commit-message-validation-config.png)
+
 ### Recent branches switcher
 Keeps track of 5 most recently used local branches for a repository and providers `Switch Recent Git Branches` action to show popup
 that allows fast switching. Popup entries ordering is from least recently used.
@@ -180,12 +189,8 @@ Notifications shown by the plugin can be configured on `Appearance & Behavior / 
 
 ## Project configuration
 
-### Defaults for new project
+### Defaults for a new project
 Default configuration for newly created projects can be setup with standard IDE functionality available under:
-
-`File / New Projects Settings / Preferences for New Projects...`
-
-If you want to change inherited project-level configuration for existing projects see [configuration overrides](#configuration-overrides) 
 
 ### Project general configuration
 
