@@ -161,22 +161,14 @@ For most of the features to work repository roots must be correctly configured i
 ### Windows/Linux configuration locations
 * File / Settings / Appearance & Behavior / Notifications
 * File / Settings / Editor / Color Scheme / GitToolBox Colors
-#### Since 203.5.0
 * File / Settings / Version Control / GitToolBox
-* File / Settings / Version Control / GitToolBox / GitToolBox Project  
-#### Pre 203.5.0
-* File / Settings / Other Settings / GitToolBox Global
-* File / Settings / Other Settings / GitToolBox Project
+* File / Settings / Version Control / GitToolBox / GitToolBox Project
 
 ### Mac OS configuration locations (with project open)
 * IntelliJ IDEA / Preferences... / Appearance & Behavior / Notifications
 * IntelliJ IDEA / Preferences... / Editor / Color Scheme / GitToolBox Colors
-#### Since 203.5.0
 * IntelliJ IDEA / Preferences... / Version Control / GitToolBox
 * IntelliJ IDEA / Preferences... / Version Control / GitToolBox / GitToolBox Project
-#### Pre 203.5.0
-* IntelliJ IDEA / Preferences... / Other Settings / GitToolBox Global
-* IntelliJ IDEA / Preferences... / Other Settings / GitToolBox Project
  
 ## Global configuration
 
