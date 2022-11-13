@@ -136,8 +136,11 @@ Lists tags on current branch and allows selection which should be pushed. They c
 ### Issue Navigation integration
 Plugin integrates with IDE `Version Control / Issue Navigation`. The moment it is configured following feature becomes active:
 * clickable issue links inside [blame details](#git-blame-display)
-* action to open issue that current branch refers to `<context menu> / Git / Current Branch Issue <issue key>` 
-* action to open issue that current line refers to `<context menu> / Git / Line Issue <issue key>` 
+    * ![issue-navigation-blame-popup.png](manual_assets/issue-navigation-blame-popup.png)  
+* highlighted issue number in line blame
+    * ![issue-navigation-blame-highlight.png](manual_assets/issue-navigation-blame-highlight.png)
+* action to open issue that current line / branch refers to `<context menu> / Git / Open Issue Link` 
+    * ![issue-navigation-action.png](manual_assets/issue-navigation-action.png)
 
 ### Git Extender integration 
 Can be selected as update action executed from [behind tracker](#behind-tracker) popup.
