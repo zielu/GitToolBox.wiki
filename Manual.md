@@ -106,10 +106,14 @@ Provides the following types of completion when editing commit message:
 Pattern based completion uses regular expression capture groups. Output consists of concatenation of input captured by each group.
 For example, regular expression `(\w+-\d+).*` matched against input `JIRA-123_some_task` will provide completion item `JIRA-123`
 
+![completion-branch.png](manual_assets/completion-branch.png)
+
 ### Commit dialog gitmoji completion
 Provides gitmoji completion when editing commit message. It is disabled by default.
 In addition to completing by name it also takes into account descriptions of the gitmoji.
 Completion inserts either Markdown or Unicode, depending on configuration.
+
+![completion-gitmoji.png](manual_assets/completion-gitmoji.png)
 
 ### Recent branches switcher
 Keeps track of 5 most recently used local branches for a repository and providers `Switch Recent Git Branches` action to show popup
@@ -125,6 +129,9 @@ or automatically. Branches can be excluded using glob patterns.
 
 ### Push selected tags
 Lists tags on current branch and allows selection which should be pushed. They can also be force-pushed.
+
+![push-tags-on-branch.png](manual_assets/push-tags-on-branch.png)
+
  
 ### Issue Navigation integration
 Plugin integrates with IDE `Version Control / Issue Navigation`. The moment it is configured following feature becomes active:
