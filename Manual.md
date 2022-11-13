@@ -148,8 +148,10 @@ Plugin integrates with IDE `Version Control / Issue Navigation`. The moment it i
     * ![issue-navigation-blame-popup.png](manual_assets/issue-navigation-blame-popup.png)  
 * highlighted issue number in line blame
     * ![issue-navigation-blame-highlight.png](manual_assets/issue-navigation-blame-highlight.png)
-* action to open issue that current line / branch refers to `<context menu> / Git / Open Issue Link` 
+* action to open issue that current line / branch refers to `<context menu> / Git / Open Issue Link`
     * ![issue-navigation-action.png](manual_assets/issue-navigation-action.png)
+    * clicking the action opens navigation popup
+    * ![issue-navigation-action.png](manual_assets/issue-navigation-popup.png)
 
 ### Git Extender integration 
 Can be selected as update action executed from [behind tracker](#behind-tracker) popup.
