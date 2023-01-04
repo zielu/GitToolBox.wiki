@@ -1,7 +1,12 @@
 # Table of contents
-1. [Features](#features)
-2. [Manual installation](#manual-installation)
-3. [Configuration](#configuration)
+1. [License and usage](#license-and-usage)
+   1. [License check](#license-check)
+   2. [Purchase and duration of license](#purchase-and-duration-of-license)
+   3. [License activation](#license-activation)
+2. [Features](#features)
+3. [Paid features](#paid-features)
+3. [Manual installation](#manual-installation)
+4. [Configuration](#configuration)
     1. [General configuration](#general-configuration)
     2. [Global](#global-configuration)
        1. [Notifications](#notifications)
@@ -10,12 +15,34 @@
         2. [Project general configuration](#project-general-configuration)
             1. [Parent branch mode](#parent-branch-mode)
         3. [Automatic fetch exclusions](#automatic-fetch-exclusions)
-4. [Troubleshooting](#Troubleshooting)
+    4. [Repository configuration](#repository-configuration)
+5. [Troubleshooting](#Troubleshooting)
+
+# License and usage
+Plugin is developed and delivered in [freemium model](https://en.wikipedia.org/wiki/Freemium).
+
+License text is available in [plugin configuration](#general-configuration)` > About > License` tab
+
+All features available before 500.x.y version will stay free and receive fixes and occasional updated. [Features](#features) marked as paid
+as available upon purchasing license using [Jetbrains Marketplace](https://plugins.jetbrains.com). 
+
+## License check
+License is checked using APIs provided by [Jetbrains Marketplace](https://plugins.jetbrains.com).
+Result of last check is available in [plugin configuration](#general-configuration)` > About > Plugin Information` tab.
+
+## Purchase and duration of license
+Duration of license depends on type of your purchase made via [Jetbrains Marketplace](https://plugins.jetbrains.com).
+Details on how each type of license available works are described in [Marketplace Docs](https://plugins.jetbrains.com/docs/marketplace/license-types-and-schemes.html)
+
+## License activation
+Due to dynamic nature of some features (for example [blame](#git-blame-display-paid)) it may be necessary to restart IDE
+after license purchase.
 
 # Features
 1. [Git status display](#git-status-display)
 2. [Not committed changes tracker](#not-committed-changes-tracker)
 3. [Git blame display](#git-blame-display)
+   1. [Git blame display (Paid)](#git-blame-display-paid)
 4. [Automatic fetch](#automatic-fetch)
 5. [Behind tracker](#behind-tracker)
 6. [Commit dialog branch completion](#commit-dialog-branch-completion)
@@ -26,6 +53,11 @@
 11. [Push selected tags](#push-selected-tags)
 12. [Issue Navigation integration](#issue-navigation-integration)
 13. [Git Extender integration](#git-extender-integration)
+14. [Repository links (Paid)](#repository-links)
+
+# Paid features
+1. [Git blame display (Paid)](#git-blame-display-paid)
+2. [Repository links (Paid)](#repository-links)
 
 ### Git status display
 Git status shows the following information:
@@ -93,6 +125,12 @@ More detailed information about the line commit is available with `Show Blame De
 
 ![blame-editor-popup.png](manual_assets/blame-editor-popup.png)
 
+### Git blame display Paid
+This is a **paid feature**.
+
+Issue references available in inline blame become clickable links.
+![issue-navigation-blame-link.png](manual_assets/issue-navigation-blame-link.png)
+
 ### Automatic fetch
 Runs git fetch at fixed intervals.
 
@@ -137,7 +175,7 @@ or automatically. Branches can be excluded using glob patterns.
 ![branch-cleanup-dialog](manual_assets/branch-cleanup.png)
 
 ### Push selected tags
-Lists tags on current branch and allows selection which should be pushed. They can also be force-pushed.
+List tags on current branch and select which ones should be pushed. They can be also force-pushed.
 
 ![push-tags-on-branch.png](manual_assets/push-tags-on-branch.png)
 
@@ -155,6 +193,19 @@ Plugin integrates with IDE `Version Control / Issue Navigation`. The moment it i
 
 ### Git Extender integration 
 Can be selected as update action executed from [behind tracker](#behind-tracker) popup.
+
+### Repository links
+This is a **paid feature**.
+
+Following repositories are supported:
+* Bitbucket (Cloud & Server)
+* Github
+
+You can open or copy browser link to file (and to exact line in file when used from editor).
+![links-context-menu.png](manual_assets/links-context-menu.png)
+
+It is also possible to copy link from browser and a notification in IDE will appear which allows to open given file in IDE.
+![reverse-link-navigation-notification.png](manual_assets/reverse-link-navigation-notification.png)
 
 # Manual installation
 To install manually from distribution artifact downloaded from `https://plugins.jetbrains.com` you must
@@ -179,10 +230,10 @@ For most of the features to work repository roots must be correctly configured i
 * File / Settings / Version Control / GitToolBox / GitToolBox Project
 
 ### Mac OS configuration locations (with project open)
-* IntelliJ IDEA / Preferences... / Appearance & Behavior / Notifications
-* IntelliJ IDEA / Preferences... / Editor / Color Scheme / GitToolBox Colors
-* IntelliJ IDEA / Preferences... / Version Control / GitToolBox
-* IntelliJ IDEA / Preferences... / Version Control / GitToolBox / GitToolBox Project
+* IntelliJ IDEA / Settings... / Appearance & Behavior / Notifications
+* IntelliJ IDEA / Settings... / Editor / Color Scheme / GitToolBox Colors
+* IntelliJ IDEA / Settings... / Version Control / GitToolBox
+* IntelliJ IDEA / Settings... / Version Control / GitToolBox / GitToolBox Project
  
 ## Global configuration
 
@@ -213,6 +264,15 @@ Exclusions are applied according to following rules:
 * If a repository with remotes is configured, only those remotes are excluded
 
 Exclusions apply only to automatic fetch, they do not influence fetch actions.
+
+## Repository configuration
+This is used by **paid features**.
+
+There are two levels on configuration. On application level you can configure how repository type is detected based on fetch uri.
+![repo-configuration-app.png](manual_assets/repo-configuration-app.png)
+
+On project level you can see which type was detected based on settings on app level.
+![repo-configuration-project.png](manual_assets/repo-configuration-project.png)
 
 # Troubleshooting
 Commonly raised questions and issues
