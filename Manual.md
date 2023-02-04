@@ -276,7 +276,7 @@ On project level you can see which type was detected based on settings on app le
 ![repo-configuration-project.png](manual_assets/repo-configuration-project.png)
 
 # Cache invalidation
-Since 500.0.1 it is possible to invalide plugin caches with `File / Invalidate Caches...`.
+Since 500.0.1 it is possible to invalidate plugin caches with `File / Invalidate Caches...`.
 There is no need to select any specific item under **Optional** section.
 
 # Troubleshooting
