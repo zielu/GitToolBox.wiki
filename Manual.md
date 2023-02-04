@@ -16,7 +16,8 @@
             1. [Parent branch mode](#parent-branch-mode)
         3. [Automatic fetch exclusions](#automatic-fetch-exclusions)
     4. [Repository configuration](#repository-configuration)
-5. [Troubleshooting](#Troubleshooting)
+5. [Cache invalidation](#cache-invalidation)
+6. [Troubleshooting](#Troubleshooting)
 
 # License and usage
 Plugin is developed and delivered in [freemium model](https://en.wikipedia.org/wiki/Freemium).
@@ -273,6 +274,10 @@ There are two levels on configuration. On application level you can configure ho
 
 On project level you can see which type was detected based on settings on app level.
 ![repo-configuration-project.png](manual_assets/repo-configuration-project.png)
+
+# Cache invalidation
+Since 500.0.1 it is possible to invalide plugin caches with `File / Invalidate Caches...`.
+There is no need to select any specific item under **Optional** section.
 
 # Troubleshooting
 Commonly raised questions and issues
