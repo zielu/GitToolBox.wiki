@@ -127,7 +127,7 @@ More detailed information about the line commit is available with `Show Blame De
 ![blame-editor-popup.png](manual_assets/blame-editor-popup.png)
 
 ### Git blame display Paid
-This is a **paid feature**.
+This is a **paid feature**. You need to set up [Issue Navigation](#issue-navigation-integration).
 
 Issue references available in inline blame become clickable links.
 ![issue-navigation-blame-link.png](manual_assets/issue-navigation-blame-link.png)
@@ -187,6 +187,7 @@ Plugin integrates with IDE `Version Control / Issue Navigation`. The moment it i
     * ![issue-navigation-blame-popup.png](manual_assets/issue-navigation-blame-popup.png)  
 * highlighted issue number in line blame
     * ![issue-navigation-blame-highlight.png](manual_assets/issue-navigation-blame-highlight.png)
+    * [paid feature](#git-blame-display-paid) makes the links clickable
 * action to open issue that current line / branch refers to `<context menu> / Git / Open Issue Link`
     * ![issue-navigation-action.png](manual_assets/issue-navigation-action.png)
     * clicking the action opens navigation popup
