@@ -207,7 +207,11 @@ You can open or copy browser link to file (and to exact line in file when used f
 ![links-context-menu.png](manual_assets/links-context-menu.png)
 
 It is also possible to copy link from browser and a notification in IDE will appear which allows to open given file in IDE.
-![reverse-link-navigation-notification.png](manual_assets/reverse-link-navigation-notification.png)
+For example:
+1. Copy a link from browser to clipboard, for example:
+    * `https://bitbucket.org/user/repository/src/a2bda0f550dd43111145b9f4a03e331f049dec28/test.txt#lines-4`
+2. After switching back to IDE you will get a notification with link to open editor from that link
+    * ![reverse-link-navigation-notification.png](manual_assets/reverse-link-navigation-notification.png)
 
 # Manual installation
 To install manually from distribution artifact downloaded from `https://plugins.jetbrains.com` you must
@@ -231,7 +235,7 @@ For most of the features to work repository roots must be correctly configured i
 * File / Settings / Version Control / GitToolBox
 * File / Settings / Version Control / GitToolBox / GitToolBox Project
 
-### Mac OS configuration locations (with project open)
+### MacOS configuration locations (with project open)
 * IntelliJ IDEA / Settings... / Appearance & Behavior / Notifications
 * IntelliJ IDEA / Settings... / Editor / Color Scheme / GitToolBox Colors
 * IntelliJ IDEA / Settings... / Version Control / GitToolBox
