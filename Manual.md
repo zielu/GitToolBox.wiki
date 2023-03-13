@@ -201,7 +201,8 @@ This is a **paid feature**.
 
 Following repositories are supported:
 * Bitbucket (Cloud & Server)
-* Github
+* GitHub
+* GitLab
 
 You can open or copy browser link to file (and to exact line in file when used from editor).
 ![links-context-menu.png](manual_assets/links-context-menu.png)
