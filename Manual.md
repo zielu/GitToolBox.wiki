@@ -247,6 +247,22 @@ For most of the features to work repository roots must be correctly configured i
 ### Notifications
 Notifications shown by the plugin can be configured on `Appearance & Behavior / Notifications` IDE config page.
 
+#### Notable notification groups
+* GitToolBox actions info - feedback from plugin actions
+* GitToolBox blame - unregistered Git roots prompt
+* GitToolBox fetch info - auto-fetch success prompt
+
+#### How to mute notifications
+Group can be muted (no notifications and entries in tool window) by selecting follow options
+
+IDE **2022.1+**:
+* Popup type: No popup
+* Show in tool window - disabled
+
+IDE **2021.3+**:
+* Popup type: No popup
+* Log - disabled
+
 ## Project configuration
 
 ### Defaults for a new project
