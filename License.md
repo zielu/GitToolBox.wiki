@@ -1,1 +1,1 @@
-[Moved to https://man.sr.ht/~zielu/gittoolbox-man/license.md](https://man.sr.ht/~zielu/gittoolbox-man/license.md)
+[Moved to https://gittoolbox.lukasz-zielinski.com/docs/license/](https://gittoolbox.lukasz-zielinski.com/docs/license/)
