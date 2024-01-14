@@ -1,1 +1,1 @@
-[Moved to https://man.sr.ht/~zielu/gittoolbox-man/manual.md](https://man.sr.ht/~zielu/gittoolbox-man/manual.md)
+[Moved to https://gittoolbox.lukasz-zielinski.com](https://gittoolbox.lukasz-zielinski.com)
